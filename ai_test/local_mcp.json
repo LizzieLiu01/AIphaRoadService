@@ -1,0 +1,16 @@
+[
+  {
+    "name": "predict_service",
+    "description": "调用本地 /alarms 接口",
+    "url": "http://localhost:5000/api/alarms",
+    "method": "GET",
+    "input": []
+  },
+  {
+    "name": "predict_post",
+    "description": "GET 请求到 /list",
+    "url": "http://localhost:5000/api/list",
+    "method": "GET",
+    "input": ["x", "y"]
+  }
+]
